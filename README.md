@@ -1,5 +1,6 @@
 <div align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999&sideNums=EAE4F4&currStreakNum=C4A1FF"/>
+<div align="center">
+  <img src="./luffy.jpg" width="150" style="border-radius: 50%; border: 3px solid #FF6B35; box-shadow: 0 0 20px rgba(255,107,53,0.4);" />
   <br/>
   <sub>INDEPENDENT DEVELOPER  /  DIGITAL CREATOR  /  TECHNOLOGY ENTHUSIAST</sub>
   <br/><br/>
