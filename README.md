@@ -208,14 +208,8 @@
   <h3>THE WORK SPEAKS</h3>
   <br/>
  <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999&sideNums=EAE4F4&currStreakNum=C4A1FF"/>
-  <br/><br/>
-  <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999"/>
-</div>
-
-<br/>
-
+  <br/>
 ---
-
 <div align="center">
   <sub>06  /  OUTSIDE THE SCREEN</sub>
   <h3>THE OTHER SIDE OF ME</h3>
