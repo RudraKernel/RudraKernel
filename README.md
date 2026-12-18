@@ -115,5 +115,3 @@ Backend Development · REST APIs · Database Systems · Software Architecture
 `END OF TRANSMISSION`
 
 \</div>
-
-
