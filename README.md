@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=320&color=0:090510,45:21113C,100:5B21B6&text=RUDRA&fontColor=FFFFFF&fontSize=110&fontAlignY=43&desc=THE%20INTERSECTION%20OF%20CODE%20%26%20CREATIVITY&descSize=15&descAlignY=68&animation=fadeIn"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=320&color=0:090510,45:21113C,100:5B21B6&text=RUDRA&fontColor=FFFFFF&fontSize=110&fontAlignY=43&desc=THE%20INTERSECTION%20OF%20CODE%20%26%20CREATIVITY&descSize=15&descAlignY=68&animation=fadeIn" alt="Rudra Banner"/>
   <br/>
   <sub>INDEPENDENT DEVELOPER  /  DIGITAL CREATOR  /  TECHNOLOGY ENTHUSIAST</sub>
   <br/><br/>
@@ -158,29 +158,32 @@
 <div align="center">
   <sub>04  /  THE DEVELOPER PROFILE</sub>
   <h3>BEHIND THE TERMINAL</h3>
+  
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2600&pause=900&color=B794F6&center=true&vCenter=true&width=550&lines=%3E+initializing+rudra.exe;%3E+loading+creative+modules;%3E+status%3A+building+something+new"/>
+  
+  <br/><br/>
+
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <h2>45+</h2>
+        <sub>FRONTEND PROJECTS</sub>
+      </td>
+      <td align="center" width="33%">
+        <h2>B.Tech</h2>
+        <sub>INFORMATION TECHNOLOGY</sub>
+      </td>
+      <td align="center" width="33%">
+        <h2>∞</h2>
+        <sub>IDEAS TO EXPLORE</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>45+</h2>
-      <sub>FRONTEND PROJECTS</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>B.Tech</h2>
-      <sub>INFORMATION TECHNOLOGY</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>∞</h2>
-      <sub>IDEAS TO EXPLORE</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
+<div align="center">
 
 **Current Development Status**
 
@@ -192,6 +195,8 @@
 | Development  | Backend Exploration            |
 | Deployment   | Vercel                         |
 | Education    | NMIMS · Shirpur                |
+
+</div>
 
 <br/>
 
