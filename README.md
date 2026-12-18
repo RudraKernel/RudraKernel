@@ -89,30 +89,29 @@ An interactive personal portfolio with 3D elements.
 
 ---
 
-## THE DEVELOPER CONSOLE
+### `02 / DEVELOPER CONSOLE`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RudraKernel&show_icons=true&hide_border=true&bg_color=080611&title_color=00F5D4&icon_color=9D4EDD&text_color=E6E6FA&rank_icon=github" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel&layout=compact&hide_border=true&bg_color=080611&title_color=00F5D4&text_color=E6E6FA" width="49%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RudraKernel&hide_border=true&background=080611&ring=9D4EDD&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=E6E6FA&dates=888899" width="85%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=500&lines=SYSTEM+STATUS%3A+ONLINE;BUILDING+SOMETHING+NEW...;EXECUTION+OVER+EXCUSES." />
 
 </div>
 
-<br/>
-
-## THE CONTRIBUTION UNIVERSE
+| SYSTEM METRIC | VALUE |
+|:---|:---:|
+| `FRONTEND PROJECTS` | **45+** |
+| `CURRENT STATUS` | **BUILDING** |
+| `PRIMARY LANGUAGE` | **JavaScript / C** |
+| `DEVELOPMENT FOCUS` | **Frontend + Backend** |
+| `DEPLOYMENT` | **Vercel** |
+| `CURRENT BASE` | **NMIMS, Shirpur** |
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RudraKernel/RudraKernel/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img src="https://github-readme-stats.vercel.app/api?username=RudraKernel&show_icons=true&hide_border=true&bg_color=030014&title_color=00F5D4&icon_color=9D4EDD&text_color=FFFFFF&rank_icon=github" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel&layout=compact&hide_border=true&bg_color=030014&title_color=00F5D4&text_color=FFFFFF" width="42%" />
 
 </div>
-
----
 
 <div align="center">
 
