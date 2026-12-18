@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=320&color=0:090510,45:21113C,100:5B21B6&text=RUDRA&fontColor=FFFFFF&fontSize=110&fontAlignY=43&desc=THE%20INTERSECTION%20OF%20CODE%20%26%20CREATIVITY&descSize=15&descAlignY=68&animation=fadeIn" alt="Rudra Banner"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999&sideNums=EAE4F4&currStreakNum=C4A1FF"/>
   <br/>
   <sub>INDEPENDENT DEVELOPER  /  DIGITAL CREATOR  /  TECHNOLOGY ENTHUSIAST</sub>
   <br/><br/>
