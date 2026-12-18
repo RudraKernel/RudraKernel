@@ -1,180 +1,262 @@
- <div align="center">
+\<!-- ╔══════════════════════════════════════════════════════════════╗ ║                         R U D R A                            ║ ║                  DIGITAL CREATOR / DEVELOPER                  ║ ╚══════════════════════════════════════════════════════════════╝ -->
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=NOVA%C2%B707&fontSize=100&fontColor=FFFFFF&color=0:030014,25:160B40,55:5426A8,80:087EAB,100:00F5D4&stroke=00F5D4&strokeWidth=1&animation=twinkling&desc=RUDRA%20K.%20%2F%2F%20CREATIVE%20ENGINEERING&descSize=17&descAlignY=75" width="100%"/>
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=18&duration=2000&pause=700&color=00F5D4&center=true&vCenter=true&width=650&lines=I+DON'T+JUST+WRITE+CODE.;I+BUILD+DIGITAL+EXPERIENCES.;IDEAS+ARE+CHEAP.+EXECUTION+IS+EVERYTHING.;WELCOME+TO+MY+UNIVERSE." />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=280&text=RUDRA&fontSize=100&fontColor=FFFFFF&color=0:030014,25:160B40,55:5426A8,80:087EAB,100:00F5D4&stroke=00F5D4&strokeWidth=1&animation=twinkling&desc=CREATIVE%20ENGINEERING%20%2F%2F%20DIGITAL%20EXPERIMENTS&descSize=16&descAlignY=75](https://capsule-render.vercel.app/api?type=venom\&height=280\&text=RUDRA\&fontSize=100\&fontColor=FFFFFF\&color=0:030014,25:160B40,55:5426A8,80:087EAB,100:00F5D4\&stroke=00F5D4\&strokeWidth=1\&animation=twinkling\&desc=CREATIVE%20ENGINEERING%20%2F%2F%20DIGITAL%20EXPERIMENTS\&descSize=16\&descAlignY=75)" />
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2200&pause=700&color=00F5D4&center=true&vCenter=true&width=700&lines=I+DON](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=17\&duration=2200\&pause=700\&color=00F5D4\&center=true\&vCenter=true\&width=700\&lines=I+DON)'T+JUST+WRITE+CODE.;I+BUILD+DIGITAL+EXPERIENCES.;DESIGN.+DEVELOP.+DEPLOY.;TURNING+IDEAS+INTO+REALITY." />
 
-<a href="https://rudra17.vercel.app"><img src="https://img.shields.io/badge/ENTER_MY_UNIVERSE-00F5D4?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://github.com/RudraKernel"><img src="https://img.shields.io/badge/EXPLORE_SOURCE-171329?style=for-the-badge&logo=github&logoColor=white"/></a>
+\<br/>
 
-<br/><br/>
+\<a href="[https://rudra17.vercel.app](https://rudra17.vercel.app)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-00F5D4?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/PORTFOLIO-00F5D4?style=for-the-badge\&logo=vercel\&logoColor=black)"/> \</a> \<a href="[https://github.com/RudraKernel](https://github.com/RudraKernel)"> \<img src="[https://img.shields.io/badge/GITHUB-171329?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-171329?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<img src="https://komarev.com/ghpvc/?username=RudraKernel&style=flat-square&color=9D4EDD&label=YOU+ARE+VISITOR" />
+\<br/>\<br/>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=RudraKernel&style=for-the-badge&color=9D4EDD&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=RudraKernel\&style=for-the-badge\&color=9D4EDD\&label=PROFILE+VISITORS)"/>
 
-<br/>
-
-<div align="center">
-
-# THE INTERNET IS MY PLAYGROUND.
-
-### AND CODE IS HOW I BUILD IT.
-
-</div>
+\</div>
 
 ---
 
-## `WHO IS RUDRA?`
+\<div align="center">
 
-I'm an IT undergraduate at **NMIMS Shirpur**, a developer, an experimenter, and someone who finds it difficult to leave an interesting idea untouched.
+## `01 // WHO AM I`
 
-I build web experiences, explore technologies, and turn random concepts into working projects.
+**Rudra K.** · IT Undergraduate · Developer · Digital Creator
 
-**45+ projects. Multiple experiments. One constantly evolving mind.**
+\</div>
 
-<sub>INDIA · INFORMATION TECHNOLOGY · ALWAYS BUILDING SOMETHING</sub>
+\<table>
+\<tr>
+\<td width="60%">
 
-<br/>
+I'm an Information Technology undergraduate at **NMIMS, Shirpur**, interested in building digital products that combine functionality, design, and creativity.
 
-## THE ARSENAL
+I enjoy experimenting with frontend development, creating interactive interfaces, and turning concepts into working projects.
 
-<div align="center">
+- Building and experimenting with web projects.
+- Exploring software engineering and backend development.
+- Learning through hands-on development.
+- Interested in creative technology and digital experiences.
 
-<img src="https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode,vercel&theme=dark" />
+\</td>
+\<td width="40%" align="center">
 
-<br/><br/>
+\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="100%"/>
 
-<img src="https://img.shields.io/badge/FRONTEND-EXPLORING-9D4EDD?style=flat-square"/>
-<img src="https://img.shields.io/badge/BACKEND-LEARNING-00F5D4?style=flat-square&labelColor=101020"/>
-<img src="https://img.shields.io/badge/C_PROGRAMMING-IN_PROGRESS-9D4EDD?style=flat-square"/>
+**45+ FRONTEND PROJECTS**
 
-</div>
+\<sub>Ideas are only the beginning.\</sub>
 
----
-
-<div align="center">
-
-# SELECTED EXPERIMENTS
-
-*Not everything starts with a plan. Some things start with curiosity.*
-
-</div>
-
-### ◈ 001 — BEYOGAWISE
-
-Real-world website development and deployment.
-
-### ◈ 002 — RUDRA.PORTFOLIO
-
-An interactive personal portfolio with 3D elements.
-
-### ◈ 003 — THE EXPERIMENT ARCHIVE
-
-45+ frontend projects, including dashboards, Kanban systems, e-commerce interfaces, chat applications and UI experiments.
-
-<div align="center">
-
-<a href="https://rudra17.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE_THE_ARCHIVE-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-
-<a href="https://github.com/RudraKernel?tab=repositories">
-<img src="https://img.shields.io/badge/OPEN_REPOSITORIES-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-### `02 / DEVELOPER CONSOLE`
+\<div align="center">
 
-<div align="center">
+## `02 // THE ARSENAL`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=500&lines=SYSTEM+STATUS%3A+ONLINE;BUILDING+SOMETHING+NEW...;EXECUTION+OVER+EXCUSES." />
+*Tools I use. Technologies I explore.*
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode,vercel&theme=dark&perline=8](https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode,vercel\&theme=dark\&perline=8)"/>
 
-| SYSTEM METRIC | VALUE |
-|:---|:---:|
-| `FRONTEND PROJECTS` | **45+** |
-| `CURRENT STATUS` | **BUILDING** |
-| `PRIMARY LANGUAGE` | **JavaScript / C** |
-| `DEVELOPMENT FOCUS` | **Frontend + Backend** |
-| `DEPLOYMENT` | **Vercel** |
-| `CURRENT BASE` | **NMIMS, Shirpur** |
+\</div>
 
-<div align="center">
+\<table>
+\<tr>
+\<td align="center" width="33%">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RudraKernel&show_icons=true&hide_border=true&bg_color=030014&title_color=00F5D4&icon_color=9D4EDD&text_color=FFFFFF&rank_icon=github" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel&layout=compact&hide_border=true&bg_color=030014&title_color=00F5D4&text_color=FFFFFF" width="42%" />
+**FRONTEND**
 
-</div>
+HTML · CSS · JavaScript
 
-<div align="center">
+\</td>
+\<td align="center" width="33%">
 
-# TRANSMISSION FROM THE LAB
+**PROGRAMMING**
 
-</div>
+C · Problem Solving
 
-```bash
-$ rudra --current-focus
+\</td>
+\<td align="center" width="33%">
 
-[01] C programming
-[02] Backend engineering
-[03] Modern web development
-[04] Creative coding
+**TOOLS**
 
-$ rudra --interests
+Git · GitHub · VS Code · Vercel
 
-Frontend engineering
-Experimental interfaces
-Software architecture
-Emerging technologies
-
-$ rudra --status
-
-Still building. Still learning.
-```
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## THE OTHER SIDE OF THE SCREEN
+\<div align="center">
 
-<div align="center">
+## `03 // SELECTED BUILDS`
 
-<img src="https://img.shields.io/badge/NOVA_07-ESPORTS_IGL-9D4EDD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FRAME_BY_FRAME-CINEMATOGRAPHY-00A6C7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BEHIND_THE_SCENES-CREATIVE_DIRECTION-6D28D9?style=for-the-badge"/>
+*Some things I've brought to life.*
 
-</div>
+\</div>
 
-Competitive esports. Team leadership. Cinematography. Filmmaking.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-Different worlds, same creative instinct.
+### ◈ RUDRA — PERSONAL PORTFOLIO
+
+An interactive personal portfolio featuring creative design, 3D elements, and a showcase of my work.
+
+\<a href="[https://rudra17.vercel.app](https://rudra17.vercel.app)">
+\<img src="[https://img.shields.io/badge/VIEW_LIVE-00F5D4?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/VIEW_LIVE-00F5D4?style=for-the-badge\&logo=vercel\&logoColor=black)"/>
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ BEYOGAWISE
+
+A real-world website project focused on presenting yoga and wellness services through a digital platform.
+
+\<sub>Website development · UI · Deployment\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ◈ WEB EXPERIMENTS
+
+A growing collection of 45+ frontend projects, interface concepts, dashboards, Kanban boards, e-commerce layouts, and responsive websites.
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ WHAT'S NEXT?
+
+More ambitious interfaces, backend development, REST APIs, database systems, and software architecture.
+
+\<sub>Currently under development.\</sub>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080611,50:32106B,100:00B8C8&height=2&section=footer" width="100%"/>
+## `04 // DEVELOPER CONSOLE`
 
-### YOU'VE REACHED THE END. OR MAYBE THE BEGINNING.
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=500&lines=%3E+INITIALIZING+RUDRA.exe;%3E+LOADING+DEVELOPER+PROFILE;%3E+SYSTEM+STATUS%3A+ONLINE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=3000\&pause=1000\&color=9D4EDD\&center=true\&vCenter=true\&width=500\&lines=%3E+INITIALIZING+RUDRA.exe;%3E+LOADING+DEVELOPER+PROFILE;%3E+SYSTEM+STATUS%3A+ONLINE)" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=2200&pause=800&color=00F5D4&center=true&vCenter=true&width=550&lines=Think+beyond+the+obvious.;Experiment+without+permission.;Make+something+worth+remembering.;See+you+in+the+next+commit._"/>
+\</div>
 
-<a href="https://rudra17.vercel.app">
-<img src="https://img.shields.io/badge/ENTER_NOVA%C2%B707-00F5D4?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
+\<table>
+\<tr>
+\<th align="left">METRIC\</th>
+\<th align="center">VALUE\</th>
+\<th align="left">STATUS\</th>
+\</tr>
+\<tr>
+\<td>Frontend Projects\</td>
+\<td align="center">\<strong>45+\</strong>\</td>
+\<td>BUILDING\</td>
+\</tr>
+\<tr>
+\<td>Current Degree\</td>
+\<td align="center">\<strong>B.Tech IT\</strong>\</td>
+\<td>IN PROGRESS\</td>
+\</tr>
+\<tr>
+\<td>Primary Languages\</td>
+\<td align="center">\<strong>C / JavaScript\</strong>\</td>
+\<td>LEARNING\</td>
+\</tr>
+\<tr>
+\<td>Development Focus\</td>
+\<td align="center">\<strong>Frontend + Backend\</strong>\</td>
+\<td>EVOLVING\</td>
+\</tr>
+\<tr>
+\<td>Deployment Platform\</td>
+\<td align="center">\<strong>Vercel\</strong>\</td>
+\<td>ACTIVE\</td>
+\</tr>
+\</table>
 
-<br/><br/>
+\<div align="center">
 
-**RUDRA K. · NOVA·07**
+### GITHUB PERFORMANCE
 
-<sub>BUILT WITH CURIOSITY. POWERED BY COFFEE. DEBUGGED BY EXPERIENCE.</sub>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=RudraKernel&show_icons=true&hide_border=true&bg_color=030014&title_color=00F5D4&icon_color=9D4EDD&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=RudraKernel\&show_icons=true\&hide_border=true\&bg_color=030014\&title_color=00F5D4\&icon_color=9D4EDD\&text_color=FFFFFF\&rank_icon=github)"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel&layout=compact&hide_border=true&bg_color=030014&title_color=00F5D4&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel\&layout=compact\&hide_border=true\&bg_color=030014\&title_color=00F5D4\&text_color=FFFFFF)"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,40:5426A8,100:030014&height=140&section=footer&animation=twinkling" width="100%"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=RudraKernel&theme=midnight-purple&hide_border=true&background=030014&ring=00F5D4&fire=9D4EDD&currStreakLabel=00F5D4](https://streak-stats.demolab.com?user=RudraKernel\&theme=midnight-purple\&hide_border=true\&background=030014\&ring=00F5D4\&fire=9D4EDD\&currStreakLabel=00F5D4)"/>
 
-</div>
+\</div>
+
+---
+
+\<div align="center">
+
+## `05 // BEYOND THE SCREEN`
+
+\<table>
+\<tr>
+\<td align="center" width="25%">
+
+🎮
+
+**ESPORTS**
+
+\</td>
+\<td align="center" width="25%">
+
+🎬
+
+**CINEMATOGRAPHY**
+
+\</td>
+\<td align="center" width="25%">
+
+🎨
+
+**CREATIVE DIRECTION**
+
+\</td>
+\<td align="center" width="25%">
+
+🌌
+
+**EXPLORATION**
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## `06 // CONNECTION ESTABLISHED`
+
+**Have an interesting idea? Let's build something.**
+
+\<a href="[https://rudra17.vercel.app](https://rudra17.vercel.app)">
+\<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-9D4EDD?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-9D4EDD?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/RudraKernel](https://github.com/RudraKernel)">
+\<img src="[https://img.shields.io/badge/CONNECT_ON_GITHUB-00F5D4?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/CONNECT_ON_GITHUB-00F5D4?style=for-the-badge\&logo=github\&logoColor=black)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:5426A8,100:030014&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F5D4,50:5426A8,100:030014\&height=120\&section=footer)"/>
+
+\<sub>RUDRA.exe · BUILT WITH CURIOSITY · RUNNING ON IDEAS\</sub>
+
+\</div>
