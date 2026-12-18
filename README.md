@@ -206,8 +206,7 @@
   <sub>05  /  GITHUB ACTIVITY</sub>
   <h3>THE WORK SPEAKS</h3>
   <br/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RudraKernel&show_icons=true&hide_border=true&bg_color=0D0817&title_color=C4A1FF&icon_color=9D72FF&text_color=EAE4F4&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RudraKernel&layout=compact&hide_border=true&bg_color=0D0817&title_color=C4A1FF&text_color=EAE4F4"/>
+ <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999&sideNums=EAE4F4&currStreakNum=C4A1FF"/>
   <br/><br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=RudraKernel&hide_border=true&background=0D0817&ring=9D72FF&fire=C4A1FF&currStreakLabel=C4A1FF&sideLabels=EAE4F4&dates=999999"/>
 </div>
